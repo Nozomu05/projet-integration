@@ -112,6 +112,12 @@ Relancer le workflow ou re-pousser le même commit ne crée jamais plusieurs con
 
 ---
 
+## Application accessible sur la VM Azure
+
+![Application déployée sur la VM Azure](docs/azure-vm-screenshot.png)
+
+---
+
 ## Choix techniques
 
 | Technologie          | Raison                                                                  |
